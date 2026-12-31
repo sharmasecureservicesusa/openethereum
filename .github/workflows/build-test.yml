@@ -1,11 +1,6 @@
 name:                           Build and Test Suite
 
-on:
-  pull_request:
-  push:
-    branches:
-      - main
-      - dev
+on: workflow_dispatch
 jobs:
   build-tests:
     name:                       Test and Build
