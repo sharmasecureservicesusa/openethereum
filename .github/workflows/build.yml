@@ -1,11 +1,6 @@
 name:                           Build Release Suite
 
-on:
-  push:
-    tags:
-      - v*
-
-# Global vars
+on: workflow_dispatch
 env:
   AWS_REGION:                   "us-east-1"
   AWS_S3_ARTIFACTS_BUCKET:      "openethereum-releases"
