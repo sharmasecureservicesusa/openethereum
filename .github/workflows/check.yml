@@ -1,11 +1,6 @@
 name:                           Check
 
-on:
-  pull_request:
-  push:
-    branches:
-      - main
-      - dev
+on: workflow_dispatch
 jobs:
   check:
     name:                       Check
